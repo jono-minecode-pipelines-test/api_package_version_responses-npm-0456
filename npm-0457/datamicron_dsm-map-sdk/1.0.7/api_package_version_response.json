@@ -1,0 +1,63 @@
+{
+    "name": "datamicron_dsm-map-sdk",
+    "version": "1.0.7",
+    "description": "A custom Leaflet-based map SDK",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "leaflet",
+        "map",
+        "sdk",
+        "dsm-map-sdk"
+    ],
+    "author": {
+        "name": "Bobur"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "leaflet": "^1.9.4",
+        "leaflet.fullscreen": "^2.0.0"
+    },
+    "devDependencies": {
+        "@types/geojson": "^7946.0.16",
+        "@types/leaflet": "^1.9.17",
+        "@types/node": "^22.14.0",
+        "typescript": "^5.3.3"
+    },
+    "_id": "datamicron_dsm-map-sdk@1.0.7",
+    "_nodeVersion": "18.19.1",
+    "_npmVersion": "9.2.0",
+    "dist": {
+        "integrity": "sha512-9MPWKXWDkfjPCuD/ckpRyX+vbx0Jlkb3Xnu9Cp/resGvTzYHYi9J95EhuBM2Xs/Qis3qkf1jTVhw1KlMrHo8lQ==",
+        "shasum": "becae8d8ab028c45c5f96e21fbed88bca0d4265e",
+        "tarball": "https://registry.npmjs.org/datamicron_dsm-map-sdk/-/datamicron_dsm-map-sdk-1.0.7.tgz",
+        "fileCount": 8,
+        "unpackedSize": 17409,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQDHdvoAf4VT8uCsMSfbHhbFkhcVwMfJoi4CyTMoCI3hPQIgJqmv3tNuAJPnP08XkCo1bUsGpvaaXdTxbz8lhSdP5q0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "boburrustamov",
+        "email": "boburrustamov2003@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "boburrustamov",
+            "email": "boburrustamov2003@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/datamicron_dsm-map-sdk_1.0.7_1763027115254_0.48548593910256765"
+    },
+    "_hasShrinkwrap": false
+}
